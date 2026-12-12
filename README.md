@@ -2,6 +2,11 @@
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chethangowda2430) 
 
+## Featured Projects
+
+- **[FixDesk](https://github.com/chethangowda3034/FixDesk)** · Campus IT helpdesk and DevOps demo. GitHub Actions tests and publishes Docker images. I rolled back a failed Ubuntu WSL deployment without losing the PostgreSQL ticket.
+- **[CampusEvents](https://github.com/chethangowda3034/CampusEvents)** · Campus event registration with six-digit join codes. UiPath screens UPI receipts against the event fee and receiver, and records the result in Google Sheets.
+
 # 💻 Tech Stack:
 
 ### Languages
