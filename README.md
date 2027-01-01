@@ -1,80 +1,47 @@
+# Chethan Gowda L S
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chethangowda2430) 
+**Software engineering · Python backend · AI automation · DevOps**
 
-## Featured Projects
+I'm a Computer Science and Business Systems Engineering student (2027) at Srinivas Institute of Technology. I build practical software systems, connect workflows with APIs, and enjoy making applications testable and reliable.
 
-- **[FixDesk](https://github.com/chethangowda3034/FixDesk)** · Campus IT helpdesk and DevOps demo. GitHub Actions tests and publishes Docker images. I rolled back a failed Ubuntu WSL deployment without losing the PostgreSQL ticket.
-- **[CampusEvents](https://github.com/chethangowda3034/CampusEvents)** · Campus event registration with six-digit join codes. UiPath screens UPI receipts against the event fee and receiver, and records the result in Google Sheets.
+[LinkedIn](https://linkedin.com/in/chethangowda2430) · [GitHub repositories](https://github.com/chethangowda3034?tab=repositories)
 
-# 💻 Tech Stack:
+## Featured engineering projects
 
-### Languages
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-293137?style=for-the-badge&logo=gnubash&logoColor=white)
+### [FixDesk](https://github.com/chethangowda3034/FixDesk) — IT helpdesk and deployment reliability
+- Built a ticket lifecycle API with FastAPI and PostgreSQL, using Docker for reproducible local deployments.
+- Automated seven API tests and live-stack smoke tests in CI; published commit-tagged images to GHCR.
+- Validated rollback of a deliberately failed release without losing ticket data, including backup and restore.
+- **Stack:** Python, FastAPI, PostgreSQL, Docker Compose, GitHub Actions, Ubuntu WSL.
+- [Read the architecture and setup guide](https://github.com/chethangowda3034/FixDesk#readme)
 
-### Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### [CampusEvents](https://github.com/chethangowda3034/CampusEvents) — event registration and RPA
+- Connected organizer sign-in, six-digit event codes, registration sheets and receipt-image submission.
+- Integrated UiPath Orchestrator to compare receipt details with the expected amount and receiver; status is returned through signed polling.
+- Receipt-image screening is not bank settlement verification.
+- **Stack:** JavaScript, Vercel API routes, Google Apps Script, Sheets, Drive, UiPath.
+- [Source and setup guide](https://github.com/chethangowda3034/CampusEvents#readme) · [Web portal](https://campusevents-seven.vercel.app/)
 
-### Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+### Educational Storyboarder AI — document-to-video prototype
+- Developed a PDF-to-video pipeline using OCR, LLM scene planning, animation, narration and captions.
+- Built a FastAPI backend and React interface with asynchronous job tracking.
+- **Stack:** Python, Tesseract, Gemini API, Manim, FFmpeg, FastAPI, React.
+- Prototype; no public repository linked yet.
 
-### Databases & Storage
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+## Technical focus
 
-### Data Science & Machine Learning
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+| Area | Tools |
+| --- | --- |
+| Backend and programming | Python, FastAPI, REST APIs, JavaScript, Node.js, Java, SQL |
+| Web and data | React, HTML/CSS, PostgreSQL, MySQL, MongoDB, SQLite |
+| Delivery and reliability | Git, Linux, Docker Compose, GitHub Actions, CI/CD |
+| AI and automation | Gemini API, OCR, UiPath, Google Apps Script |
+| Cloud foundations | AWS and GCP fundamentals, Vercel |
 
-### Automation & RPA
-![UiPath Orchestrator](https://img.shields.io/badge/UiPath%20Orchestrator-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
-![UiPath Maestro](https://img.shields.io/badge/UiPath%20Maestro-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)
+## Community and learning
 
-### DevOps & Deployment
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GHCR](https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white)
-![Ubuntu WSL](https://img.shields.io/badge/Ubuntu%20WSL-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![systemd](https://img.shields.io/badge/systemd-2B2B2B?style=for-the-badge&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+- Vice President, Srinivas Student Open-Source Community (SSOSC)
+- UiPath Student Developer Champion
+- UI/UX Designer, Google Developer Groups
 
-### Design
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-# 📊 GitHub Stats:
-![GitHub activity stats](https://github-readme-stats.vercel.app/api?username=chethangowda3034&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=chethangowda3034&theme=dark&hide_border=false)<br/>
-![Most used languages on public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=chethangowda3034&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Currently focusing on software engineering fundamentals, practical AI integrations and reliable deployment. Open to software engineering, AI automation, forward deployed engineering and DevOps internships or entry-level opportunities.
